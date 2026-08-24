@@ -1,0 +1,496 @@
+match_id,batter,season,date,venue,batting_team,bowling_team,Runs,Balls,Fours,Sixes,Dismissed,Strike_Rate,Fifty,Century
+335982,V Kohli,2007/08,2008-04-18,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,1,5,0,0,1,20.0,0,0
+335985,V Kohli,2007/08,2008-04-20,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,23,14,3,1,1,164.28571428571428,0,0
+335986,RG Sharma,2007/08,2008-04-20,Eden Gardens,Deccan Chargers,Kolkata Knight Riders,0,3,0,0,1,0.0,0,0
+335988,RG Sharma,2007/08,2008-04-22,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Delhi Daredevils,66,36,6,4,1,183.33333333333331,1,0
+335990,RG Sharma,2007/08,2008-04-24,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Rajasthan Royals,36,30,3,1,1,120.0,0,0
+335992,V Kohli,2007/08,2008-04-26,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,13,14,0,1,1,92.85714285714286,0,0
+335996,V Kohli,2007/08,2008-04-28,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,12,7,2,0,1,171.42857142857142,0,0
+335998,V Kohli,2007/08,2008-04-30,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,1,1,0,0,0,100.0,0,0
+335999,RG Sharma,2007/08,2008-05-01,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Kings XI Punjab,76,42,10,2,0,180.95238095238096,1,0
+336002,RG Sharma,2007/08,2008-05-25,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Royal Challengers Bangalore,17,16,2,0,1,106.25,0,0
+336002,V Kohli,2007/08,2008-05-25,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Deccan Chargers,9,5,2,0,1,180.0,0,0
+336006,V Kohli,2007/08,2008-05-05,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,34,36,5,0,1,94.44444444444444,0,0
+336007,RG Sharma,2007/08,2008-05-06,"MA Chidambaram Stadium, Chepauk",Deccan Chargers,Chennai Super Kings,23,17,2,1,1,135.29411764705884,0,0
+336011,RG Sharma,2007/08,2008-05-09,Sawai Mansingh Stadium,Deccan Chargers,Rajasthan Royals,5,8,0,0,1,62.5,0,0
+336012,V Kohli,2007/08,2008-05-28,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,0,1,0,0,1,0.0,0,0
+336014,RG Sharma,2007/08,2008-05-11,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Kolkata Knight Riders,33,24,3,2,1,137.5,0,0
+336016,V Kohli,2007/08,2008-05-12,"Punjab Cricket Association Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,21,22,4,0,1,95.45454545454545,0,0
+336020,RG Sharma,2007/08,2008-05-15,Feroz Shah Kotla,Deccan Chargers,Delhi Daredevils,35,18,3,2,1,194.44444444444443,0,0
+336023,V Kohli,2007/08,2008-05-17,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,3,7,0,0,1,42.857142857142854,0,0
+336024,RG Sharma,2007/08,2008-05-18,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,Mumbai Indians,6,10,1,0,1,60.0,0,0
+336029,V Kohli,2007/08,2008-05-21,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,10,16,1,0,1,62.5,0,0
+336031,RG Sharma,2007/08,2008-05-23,"Punjab Cricket Association Stadium, Mohali",Deccan Chargers,Kings XI Punjab,50,27,3,4,1,185.1851851851852,1,0
+336034,RG Sharma,2007/08,2008-05-03,M Chinnaswamy Stadium,Deccan Chargers,Royal Challengers Bangalore,57,42,5,3,1,135.71428571428572,1,0
+336034,V Kohli,2007/08,2008-05-03,M Chinnaswamy Stadium,Royal Challengers Bangalore,Deccan Chargers,38,29,1,2,1,131.0344827586207,0,0
+392182,V Kohli,2009,2009-04-18,Newlands,Royal Challengers Bangalore,Rajasthan Royals,3,8,0,0,1,37.5,0,0
+392184,RG Sharma,2009,2009-04-19,Newlands,Deccan Chargers,Kolkata Knight Riders,36,32,3,2,0,112.5,0,0
+392185,V Kohli,2009,2009-04-20,St George's Park,Royal Challengers Bangalore,Chennai Super Kings,11,13,0,1,1,84.61538461538461,0,0
+392188,RG Sharma,2009,2009-04-22,Newlands,Deccan Chargers,Royal Challengers Bangalore,52,30,1,5,1,173.33333333333334,1,0
+392188,V Kohli,2009,2009-04-22,Newlands,Royal Challengers Bangalore,Deccan Chargers,50,32,7,0,1,156.25,1,0
+392191,V Kohli,2009,2009-04-24,Kingsmead,Royal Challengers Bangalore,Kings XI Punjab,2,3,0,0,1,66.66666666666666,0,0
+392192,RG Sharma,2009,2009-04-25,Kingsmead,Deccan Chargers,Mumbai Indians,3,5,0,0,1,60.0,0,0
+392194,V Kohli,2009,2009-04-26,St George's Park,Royal Challengers Bangalore,Delhi Daredevils,22,24,1,0,1,91.66666666666666,0,0
+392196,RG Sharma,2009,2009-04-27,Kingsmead,Deccan Chargers,Chennai Super Kings,18,19,0,1,1,94.73684210526315,0,0
+392199,V Kohli,2009,2009-04-29,Kingsmead,Royal Challengers Bangalore,Kolkata Knight Riders,19,12,1,1,1,158.33333333333331,0,0
+392201,RG Sharma,2009,2009-04-30,SuperSport Park,Deccan Chargers,Delhi Daredevils,17,20,2,0,1,85.0,0,0
+392204,V Kohli,2009,2009-05-01,Kingsmead,Royal Challengers Bangalore,Kings XI Punjab,16,14,2,0,1,114.28571428571428,0,0
+392205,RG Sharma,2009,2009-05-02,St George's Park,Deccan Chargers,Rajasthan Royals,38,32,2,2,1,118.75,0,0
+392209,RG Sharma,2009,2009-05-04,Buffalo Park,Deccan Chargers,Chennai Super Kings,21,20,2,1,1,105.0,0,0
+392212,RG Sharma,2009,2009-05-06,SuperSport Park,Deccan Chargers,Mumbai Indians,38,36,2,1,1,105.55555555555556,0,0
+392213,V Kohli,2009,2009-05-07,SuperSport Park,Royal Challengers Bangalore,Rajasthan Royals,15,22,1,0,1,68.18181818181817,0,0
+392216,RG Sharma,2009,2009-05-09,De Beers Diamond Oval,Deccan Chargers,Kings XI Punjab,9,15,1,0,1,60.0,0,0
+392218,V Kohli,2009,2009-05-10,St George's Park,Royal Challengers Bangalore,Mumbai Indians,20,22,4,0,1,90.9090909090909,0,0
+392220,RG Sharma,2009,2009-05-11,De Beers Diamond Oval,Deccan Chargers,Rajasthan Royals,9,14,0,0,1,64.28571428571429,0,0
+392223,RG Sharma,2009,2009-05-13,Kingsmead,Deccan Chargers,Delhi Daredevils,6,7,1,0,1,85.71428571428571,0,0
+392224,V Kohli,2009,2009-05-14,Kingsmead,Royal Challengers Bangalore,Chennai Super Kings,38,35,4,2,1,108.57142857142857,0,0
+392228,RG Sharma,2009,2009-05-16,New Wanderers Stadium,Deccan Chargers,Kolkata Knight Riders,32,13,3,2,0,246.15384615384616,0,0
+392229,RG Sharma,2009,2009-05-17,New Wanderers Stadium,Deccan Chargers,Kings XI Punjab,42,26,3,3,1,161.53846153846155,0,0
+392236,RG Sharma,2009,2009-05-21,SuperSport Park,Deccan Chargers,Royal Challengers Bangalore,12,12,1,0,1,100.0,0,0
+392236,V Kohli,2009,2009-05-21,SuperSport Park,Royal Challengers Bangalore,Deccan Chargers,19,9,0,2,0,211.11111111111111,0,0
+392237,RG Sharma,2009,2009-05-22,SuperSport Park,Deccan Chargers,Delhi Daredevils,5,11,0,0,0,45.45454545454545,0,0
+392238,V Kohli,2009,2009-05-23,New Wanderers Stadium,Royal Challengers Bangalore,Chennai Super Kings,24,17,1,2,0,141.1764705882353,0,0
+392239,RG Sharma,2009,2009-05-24,New Wanderers Stadium,Deccan Chargers,Royal Challengers Bangalore,24,23,1,1,1,104.34782608695652,0,0
+392239,V Kohli,2009,2009-05-24,New Wanderers Stadium,Royal Challengers Bangalore,Deccan Chargers,7,8,1,0,1,87.5,0,0
+419106,RG Sharma,2009/10,2010-03-12,Dr DY Patil Sports Academy,Deccan Chargers,Kolkata Knight Riders,13,12,2,0,1,108.33333333333333,0,0
+419109,V Kohli,2009/10,2010-03-14,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,2,5,0,0,1,40.0,0,0
+419110,RG Sharma,2009/10,2010-03-14,"MA Chidambaram Stadium, Chepauk",Deccan Chargers,Chennai Super Kings,19,10,2,1,0,190.0,0,0
+419112,V Kohli,2009/10,2010-03-16,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,16,12,1,1,0,133.33333333333331,0,0
+419117,RG Sharma,2009/10,2010-03-19,Barabati Stadium,Deccan Chargers,Kings XI Punjab,1,2,0,0,1,50.0,0,0
+419119,V Kohli,2009/10,2010-03-20,Brabourne Stadium,Royal Challengers Bangalore,Mumbai Indians,17,12,0,2,1,141.66666666666669,0,0
+419120,RG Sharma,2009/10,2010-03-21,Barabati Stadium,Deccan Chargers,Delhi Daredevils,45,30,3,3,1,150.0,0,0
+419123,V Kohli,2009/10,2010-03-23,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,24,16,2,1,1,150.0,0,0
+419126,RG Sharma,2009/10,2010-03-26,"Sardar Patel Stadium, Motera",Deccan Chargers,Rajasthan Royals,49,35,2,3,1,140.0,0,0
+419128,V Kohli,2009/10,2010-03-25,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,38,23,4,1,0,165.2173913043478,0,0
+419130,RG Sharma,2009/10,2010-03-28,Dr DY Patil Sports Academy,Deccan Chargers,Mumbai Indians,45,28,3,2,1,160.71428571428572,0,0
+419133,V Kohli,2009/10,2010-03-31,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,34,24,3,1,1,141.66666666666669,0,0
+419135,RG Sharma,2009/10,2010-04-01,Eden Gardens,Deccan Chargers,Kolkata Knight Riders,2,6,0,0,1,33.33333333333333,0,0
+419136,V Kohli,2009/10,2010-04-02,"Punjab Cricket Association Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,42,26,4,1,1,161.53846153846155,0,0
+419138,RG Sharma,2009/10,2010-04-03,Brabourne Stadium,Deccan Chargers,Mumbai Indians,11,13,0,0,1,84.61538461538461,0,0
+419140,V Kohli,2009/10,2010-04-04,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,13,11,1,0,1,118.18181818181819,0,0
+419141,RG Sharma,2009/10,2010-04-05,"Vidarbha Cricket Association Stadium, Jamtha",Deccan Chargers,Rajasthan Royals,73,44,8,2,1,165.9090909090909,1,0
+419145,RG Sharma,2009/10,2010-04-08,M Chinnaswamy Stadium,Deccan Chargers,Royal Challengers Bangalore,6,5,1,0,1,120.0,0,0
+419145,V Kohli,2009/10,2010-04-08,M Chinnaswamy Stadium,Royal Challengers Bangalore,Deccan Chargers,58,35,4,4,1,165.71428571428572,1,0
+419147,RG Sharma,2009/10,2010-04-10,"Vidarbha Cricket Association Stadium, Jamtha",Deccan Chargers,Chennai Super Kings,8,15,0,0,1,53.333333333333336,0,0
+419151,RG Sharma,2009/10,2010-04-12,"Vidarbha Cricket Association Stadium, Jamtha",Deccan Chargers,Royal Challengers Bangalore,51,46,7,0,1,110.86956521739131,1,0
+419151,V Kohli,2009/10,2010-04-12,"Vidarbha Cricket Association Stadium, Jamtha",Royal Challengers Bangalore,Deccan Chargers,3,4,0,0,1,75.0,0,0
+419154,V Kohli,2009/10,2010-04-14,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,14,13,2,0,1,107.6923076923077,0,0
+419156,RG Sharma,2009/10,2010-04-16,Himachal Pradesh Cricket Association Stadium,Deccan Chargers,Kings XI Punjab,68,38,6,3,0,178.94736842105263,1,0
+419157,V Kohli,2009/10,2010-04-17,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,37,24,4,1,1,154.16666666666669,0,0
+419160,RG Sharma,2009/10,2010-04-18,Feroz Shah Kotla,Deccan Chargers,Delhi Daredevils,11,9,2,0,1,122.22222222222223,0,0
+419162,V Kohli,2009/10,2010-04-21,Dr DY Patil Sports Academy,Royal Challengers Bangalore,Mumbai Indians,9,7,1,0,1,128.57142857142858,0,0
+419163,RG Sharma,2009/10,2010-04-22,Dr DY Patil Sports Academy,Deccan Chargers,Chennai Super Kings,2,5,0,0,1,40.0,0,0
+419164,RG Sharma,2009/10,2010-04-24,Dr DY Patil Sports Academy,Deccan Chargers,Royal Challengers Bangalore,0,4,0,0,1,0.0,0,0
+501200,V Kohli,2011,2011-04-09,Nehru Stadium,Royal Challengers Bangalore,Kochi Tuskers Kerala,23,18,4,0,1,127.77777777777777,0,0
+501201,RG Sharma,2011,2011-04-10,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,27,30,3,0,0,90.0,0,0
+501205,V Kohli,2011,2011-04-12,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,12,19,2,0,1,63.1578947368421,0,0
+501208,V Kohli,2011,2011-04-14,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Deccan Chargers,71,51,5,3,1,139.2156862745098,1,0
+501211,V Kohli,2011,2011-04-16,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,35,28,4,1,1,125.0,0,0
+501218,RG Sharma,2011,2011-04-20,Wankhede Stadium,Mumbai Indians,Pune Warriors,20,18,1,1,0,111.11111111111111,0,0
+501221,RG Sharma,2011,2011-04-22,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,87,48,8,5,1,181.25,1,0
+501222,V Kohli,2011,2011-04-22,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,30,23,3,1,0,130.43478260869566,0,0
+501224,RG Sharma,2011,2011-04-24,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Deccan Chargers,56,34,5,3,0,164.70588235294116,1,0
+501227,V Kohli,2011,2011-04-26,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,56,38,8,2,1,147.36842105263156,1,0
+501231,RG Sharma,2011,2011-04-29,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,13,22,1,0,1,59.09090909090909,0,0
+501232,V Kohli,2011,2011-04-29,M Chinnaswamy Stadium,Royal Challengers Bangalore,Pune Warriors,67,42,4,4,1,159.52380952380955,1,0
+501237,RG Sharma,2011,2011-05-02,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,18,11,3,0,1,163.63636363636365,0,0
+501241,RG Sharma,2011,2011-05-04,Dr DY Patil Sports Academy,Mumbai Indians,Pune Warriors,12,20,0,0,1,60.0,0,0
+501244,V Kohli,2011,2011-05-06,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,27,31,4,0,1,87.09677419354838,0,0
+501246,RG Sharma,2011,2011-05-07,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,49,32,2,3,1,153.125,0,0
+501247,V Kohli,2011,2011-05-08,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kochi Tuskers Kerala,27,33,3,0,0,81.81818181818183,0,0
+501251,RG Sharma,2011,2011-05-10,"Punjab Cricket Association Stadium, Mohali",Mumbai Indians,Kings XI Punjab,5,5,1,0,1,100.0,0,0
+501252,V Kohli,2011,2011-05-11,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,39,34,3,1,0,114.70588235294117,0,0
+501255,V Kohli,2011,2011-05-14,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,15,15,2,0,1,100.0,0,0
+501256,RG Sharma,2011,2011-05-14,Wankhede Stadium,Mumbai Indians,Deccan Chargers,4,6,1,0,1,66.66666666666666,0,0
+501260,V Kohli,2011,2011-05-17,Himachal Pradesh Cricket Association Stadium,Royal Challengers Bangalore,Kings XI Punjab,11,11,2,0,1,100.0,0,0
+501263,RG Sharma,2011,2011-05-20,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,58,47,5,1,1,123.40425531914893,1,0
+501266,V Kohli,2011,2011-05-22,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,31,29,5,0,1,106.89655172413792,0,0
+501267,RG Sharma,2011,2011-05-22,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,10,9,1,0,1,111.11111111111111,0,0
+501268,V Kohli,2011,2011-05-24,Wankhede Stadium,Royal Challengers Bangalore,Chennai Super Kings,70,44,5,3,0,159.0909090909091,1,0
+501270,RG Sharma,2011,2011-05-27,"MA Chidambaram Stadium, Chepauk",Mumbai Indians,Royal Challengers Bangalore,13,15,1,0,1,86.66666666666667,0,0
+501270,V Kohli,2011,2011-05-27,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Mumbai Indians,8,12,0,0,1,66.66666666666666,0,0
+501271,V Kohli,2011,2011-05-28,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,35,32,1,1,1,109.375,0,0
+548306,RG Sharma,2012,2012-04-04,"MA Chidambaram Stadium, Chepauk",Mumbai Indians,Chennai Super Kings,0,3,0,0,1,0.0,0,0
+548308,RG Sharma,2012,2012-04-06,Wankhede Stadium,Mumbai Indians,Pune Warriors,1,6,0,0,1,16.666666666666664,0,0
+548310,V Kohli,2012,2012-04-07,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,8,8,1,0,1,100.0,0,0
+548314,RG Sharma,2012,2012-04-09,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Deccan Chargers,73,50,4,5,0,146.0,1,0
+548315,V Kohli,2012,2012-04-10,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,6,14,1,0,1,42.857142857142854,0,0
+548317,RG Sharma,2012,2012-04-11,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,21,13,2,1,1,161.53846153846155,0,0
+548318,V Kohli,2012,2012-04-12,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,57,46,5,2,1,123.91304347826086,1,0
+548324,V Kohli,2012,2012-04-15,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,22,18,2,0,1,122.22222222222223,0,0
+548325,RG Sharma,2012,2012-04-16,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,29,27,5,0,1,107.40740740740742,0,0
+548327,V Kohli,2012,2012-04-17,M Chinnaswamy Stadium,Royal Challengers Bangalore,Pune Warriors,16,19,1,0,1,84.21052631578947,0,0
+548331,V Kohli,2012,2012-04-20,"Punjab Cricket Association Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,4,4,1,0,1,100.0,0,0
+548334,RG Sharma,2012,2012-04-22,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,2,5,0,0,1,40.0,0,0
+548336,V Kohli,2012,2012-04-23,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,16,16,2,0,1,100.0,0,0
+548339,RG Sharma,2012,2012-04-25,"Punjab Cricket Association Stadium, Mohali",Mumbai Indians,Kings XI Punjab,50,30,3,3,1,166.66666666666669,1,0
+548342,RG Sharma,2012,2012-04-27,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,12,6,1,1,1,200.0,0,0
+548344,V Kohli,2012,2012-04-28,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,18,19,3,0,1,94.73684210526315,0,0
+548346,RG Sharma,2012,2012-04-29,Wankhede Stadium,Mumbai Indians,Deccan Chargers,42,48,4,1,1,87.5,0,0
+548350,V Kohli,2012,2012-05-02,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,45,42,3,2,1,107.14285714285714,0,0
+548351,RG Sharma,2012,2012-05-03,Subrata Roy Sahara Stadium,Mumbai Indians,Pune Warriors,3,5,0,0,1,60.0,0,0
+548355,RG Sharma,2012,2012-05-06,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,60,46,6,2,1,130.43478260869566,1,0
+548356,V Kohli,2012,2012-05-06,M Chinnaswamy Stadium,Royal Challengers Bangalore,Deccan Chargers,9,9,1,0,1,100.0,0,0
+548360,RG Sharma,2012,2012-05-09,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,0,3,0,0,1,0.0,0,0
+548360,V Kohli,2012,2012-05-09,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,36,25,1,2,0,144.0,0,0
+548362,V Kohli,2012,2012-05-11,Subrata Roy Sahara Stadium,Royal Challengers Bangalore,Pune Warriors,9,12,1,0,1,75.0,0,0
+548363,RG Sharma,2012,2012-05-12,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,109,60,12,5,0,181.66666666666666,0,1
+548367,RG Sharma,2012,2012-05-14,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,5,7,1,0,1,71.42857142857143,0,0
+548367,V Kohli,2012,2012-05-14,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,3,1,0,0,0,300.0,0,0
+548370,RG Sharma,2012,2012-05-16,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,12,14,1,0,1,85.71428571428571,0,0
+548372,V Kohli,2012,2012-05-17,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,73,53,9,1,0,137.73584905660377,1,0
+548376,V Kohli,2012,2012-05-20,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Deccan Chargers,42,40,2,3,1,105.0,0,0
+548379,RG Sharma,2012,2012-05-23,M Chinnaswamy Stadium,Mumbai Indians,Chennai Super Kings,14,19,0,0,1,73.68421052631578,0,0
+597999,RG Sharma,2013,2013-04-04,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,11,11,1,0,1,100.0,0,0
+597999,V Kohli,2013,2013-04-04,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,24,14,4,1,1,171.42857142857142,0,0
+598002,RG Sharma,2013,2013-04-06,"MA Chidambaram Stadium, Chepauk",Mumbai Indians,Chennai Super Kings,8,10,1,0,1,80.0,0,0
+598004,V Kohli,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Sunrisers Hyderabad,51,46,6,1,1,110.86956521739131,1,0
+598006,RG Sharma,2013,2013-04-09,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,74,50,4,5,0,148.0,1,0
+598008,V Kohli,2013,2013-04-11,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,35,27,4,2,1,129.62962962962962,0,0
+598011,RG Sharma,2013,2013-04-13,Wankhede Stadium,Mumbai Indians,Pune Warriors,62,32,3,5,0,193.75,1,0
+598012,V Kohli,2013,2013-04-13,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,58,47,2,2,1,123.40425531914893,1,0
+598017,V Kohli,2013,2013-04-16,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,65,50,7,1,1,130.0,1,0
+598019,RG Sharma,2013,2013-04-17,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,2,7,0,0,1,28.57142857142857,0,0
+598023,V Kohli,2013,2013-04-20,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,1,4,0,0,1,25.0,0,0
+598024,RG Sharma,2013,2013-04-21,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,73,43,5,5,1,169.7674418604651,1,0
+598027,V Kohli,2013,2013-04-23,M Chinnaswamy Stadium,Royal Challengers Bangalore,Pune Warriors,11,9,0,1,1,122.22222222222223,0,0
+598029,RG Sharma,2013,2013-04-24,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,34,28,1,2,1,121.42857142857142,0,0
+598033,RG Sharma,2013,2013-04-27,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,10,8,1,0,1,125.0,0,0
+598033,V Kohli,2013,2013-04-27,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,1,4,0,0,1,25.0,0,0
+598036,V Kohli,2013,2013-04-29,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,32,35,3,0,1,91.42857142857143,0,0
+598037,RG Sharma,2013,2013-04-29,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,79,39,6,6,0,202.56410256410254,1,0
+598039,RG Sharma,2013,2013-05-01,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Sunrisers Hyderabad,22,22,2,0,1,100.0,0,0
+598042,V Kohli,2013,2013-05-02,Subrata Roy Sahara Stadium,Royal Challengers Bangalore,Pune Warriors,25,18,3,0,1,138.88888888888889,0,0
+598045,V Kohli,2013,2013-05-14,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,57,43,6,2,1,132.5581395348837,1,0
+598046,RG Sharma,2013,2013-05-05,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,39,30,3,1,0,130.0,0,0
+598048,V Kohli,2013,2013-04-09,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,93,47,11,4,0,197.87234042553192,1,0
+598050,RG Sharma,2013,2013-05-07,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,16,11,1,1,1,145.45454545454547,0,0
+598054,V Kohli,2013,2013-05-10,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,99,58,10,4,1,170.68965517241378,1,0
+598055,RG Sharma,2013,2013-05-11,Subrata Roy Sahara Stadium,Mumbai Indians,Pune Warriors,37,41,3,0,1,90.2439024390244,0,0
+598057,V Kohli,2013,2013-05-12,JSCA International Stadium Complex,Royal Challengers Bangalore,Kolkata Knight Riders,17,14,2,0,1,121.42857142857142,0,0
+598060,RG Sharma,2013,2013-05-13,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,20,15,0,2,0,133.33333333333331,0,0
+598063,RG Sharma,2013,2013-05-15,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,14,9,2,0,1,155.55555555555557,0,0
+598064,V Kohli,2013,2013-05-06,"Punjab Cricket Association Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,14,14,1,0,1,100.0,0,0
+598066,RG Sharma,2013,2013-05-18,Himachal Pradesh Cricket Association Stadium,Mumbai Indians,Kings XI Punjab,25,25,2,1,1,100.0,0,0
+598068,V Kohli,2013,2013-05-18,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,56,29,6,4,0,193.10344827586206,1,0
+598070,RG Sharma,2013,2013-05-21,Feroz Shah Kotla,Mumbai Indians,Chennai Super Kings,8,15,0,0,1,53.333333333333336,0,0
+598072,RG Sharma,2013,2013-05-24,Eden Gardens,Mumbai Indians,Rajasthan Royals,2,8,0,0,1,25.0,0,0
+598073,RG Sharma,2013,2013-05-26,Eden Gardens,Mumbai Indians,Chennai Super Kings,2,5,0,0,1,40.0,0,0
+729279,RG Sharma,2014,2014-04-16,Sheikh Zayed Stadium,Mumbai Indians,Kolkata Knight Riders,27,20,0,1,1,135.0,0,0
+729281,V Kohli,2014,2014-04-17,Sharjah Cricket Stadium,Royal Challengers Bangalore,Delhi Daredevils,49,38,2,3,0,128.94736842105263,0,0
+729287,RG Sharma,2014,2014-04-19,Dubai International Cricket Stadium,Mumbai Indians,Royal Challengers Bangalore,2,5,0,0,1,40.0,0,0
+729287,V Kohli,2014,2014-04-19,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,0,2,0,0,1,0.0,0,0
+729299,V Kohli,2014,2014-04-24,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,31,23,4,0,1,134.7826086956522,0,0
+729303,RG Sharma,2014,2014-04-25,Dubai International Cricket Stadium,Mumbai Indians,Chennai Super Kings,50,41,3,2,1,121.95121951219512,1,0
+729305,V Kohli,2014,2014-04-26,Sheikh Zayed Stadium,Royal Challengers Bangalore,Rajasthan Royals,21,25,3,0,1,84.0,0,0
+729309,RG Sharma,2014,2014-04-27,Sharjah Cricket Stadium,Mumbai Indians,Delhi Daredevils,4,5,0,0,1,80.0,0,0
+729313,V Kohli,2014,2014-04-28,Dubai International Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,4,2,1,0,1,200.0,0,0
+729317,RG Sharma,2014,2014-04-30,Dubai International Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,1,5,0,0,1,20.0,0,0
+733973,RG Sharma,2014,2014-05-03,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,39,34,4,2,1,114.70588235294117,0,0
+733977,V Kohli,2014,2014-05-04,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,0,5,0,0,1,0.0,0,0
+733983,RG Sharma,2014,2014-05-06,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,59,35,3,4,0,168.57142857142858,1,0
+733983,V Kohli,2014,2014-05-06,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,35,28,2,2,1,125.0,0,0
+733991,V Kohli,2014,2014-05-09,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,0,1,0,0,1,0.0,0,0
+733995,RG Sharma,2014,2014-05-10,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,19,19,1,0,1,100.0,0,0
+733999,V Kohli,2014,2014-05-11,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,4,9,1,0,1,44.44444444444444,0,0
+734001,RG Sharma,2014,2014-05-12,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Sunrisers Hyderabad,14,6,3,0,0,233.33333333333334,0,0
+734005,V Kohli,2014,2014-05-13,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,10,11,0,0,1,90.9090909090909,0,0
+734009,RG Sharma,2014,2014-05-14,Barabati Stadium,Mumbai Indians,Kolkata Knight Riders,51,45,4,2,1,113.33333333333333,1,0
+734013,V Kohli,2014,2014-05-18,JSCA International Stadium Complex,Royal Challengers Bangalore,Chennai Super Kings,27,29,1,1,1,93.10344827586206,0,0
+734017,RG Sharma,2014,2014-05-19,"Sardar Patel Stadium, Motera",Mumbai Indians,Rajasthan Royals,40,19,3,4,1,210.52631578947367,0,0
+734021,V Kohli,2014,2014-05-20,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Sunrisers Hyderabad,67,41,4,4,1,163.41463414634146,1,0
+734025,RG Sharma,2014,2014-05-21,"Punjab Cricket Association Stadium, Mohali",Mumbai Indians,Kings XI Punjab,18,20,2,0,1,90.0,0,0
+734027,V Kohli,2014,2014-05-22,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,38,31,3,1,1,122.58064516129032,0,0
+734031,RG Sharma,2014,2014-05-23,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,30,21,4,0,1,142.85714285714286,0,0
+734035,V Kohli,2014,2014-05-24,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,73,49,2,5,1,148.9795918367347,1,0
+734041,RG Sharma,2014,2014-05-25,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,16,11,1,1,1,145.45454545454547,0,0
+734045,RG Sharma,2014,2014-05-28,Brabourne Stadium,Mumbai Indians,Chennai Super Kings,20,16,3,0,1,125.0,0,0
+829705,RG Sharma,2015,2015-04-08,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,98,65,12,4,0,150.76923076923077,1,0
+829713,V Kohli,2015,2015-04-11,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,13,15,0,1,1,86.66666666666667,0,0
+829717,RG Sharma,2015,2015-04-12,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,0,2,0,0,1,0.0,0,0
+829719,V Kohli,2015,2015-04-13,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,41,37,4,2,1,110.8108108108108,0,0
+829721,RG Sharma,2015,2015-04-14,"Sardar Patel Stadium, Motera",Mumbai Indians,Rajasthan Royals,0,5,0,0,1,0.0,0,0
+829729,RG Sharma,2015,2015-04-17,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,50,31,5,1,1,161.29032258064515,1,0
+829737,RG Sharma,2015,2015-04-19,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,42,15,3,4,1,280.0,0,0
+829737,V Kohli,2015,2015-04-19,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,18,18,1,1,1,100.0,0,0
+829745,V Kohli,2015,2015-04-22,M Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,51,42,4,2,1,121.42857142857142,1,0
+829747,RG Sharma,2015,2015-04-23,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,30,24,0,2,1,125.0,0,0
+829749,V Kohli,2015,2015-04-24,"Sardar Patel Stadium, Motera",Royal Challengers Bangalore,Rajasthan Royals,62,46,1,3,0,134.7826086956522,1,0
+829751,RG Sharma,2015,2015-04-25,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,24,15,2,1,1,160.0,0,0
+829757,V Kohli,2015,2015-04-26,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,35,23,6,0,0,152.17391304347828,0,0
+829763,V Kohli,2015,2015-04-29,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,1,4,0,0,1,25.0,0,0
+829769,RG Sharma,2015,2015-05-01,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,27,21,2,1,1,128.57142857142858,0,0
+829771,V Kohli,2015,2015-05-02,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,34,20,2,3,1,170.0,0,0
+829775,RG Sharma,2015,2015-05-03,"Punjab Cricket Association Stadium, Mohali",Mumbai Indians,Kings XI Punjab,26,20,2,0,1,130.0,0,0
+829779,V Kohli,2015,2015-05-04,"MA Chidambaram Stadium, Chepauk",Royal Challengers Bangalore,Chennai Super Kings,48,44,2,1,1,109.09090909090908,0,0
+829783,RG Sharma,2015,2015-05-05,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,46,37,2,3,1,124.32432432432432,0,0
+829785,V Kohli,2015,2015-05-06,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,32,30,3,1,1,106.66666666666667,0,0
+829789,RG Sharma,2015,2015-05-08,"MA Chidambaram Stadium, Chepauk",Mumbai Indians,Chennai Super Kings,18,22,0,0,1,81.81818181818183,0,0
+829795,RG Sharma,2015,2015-05-10,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,15,13,1,1,1,115.38461538461537,0,0
+829795,V Kohli,2015,2015-05-10,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,82,50,6,4,0,164.0,1,0
+829803,V Kohli,2015,2015-05-13,"Punjab Cricket Association Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,19,9,2,1,1,211.11111111111111,0,0
+829805,RG Sharma,2015,2015-05-14,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,30,21,5,0,1,142.85714285714286,0,0
+829807,V Kohli,2015,2015-05-15,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Sunrisers Hyderabad,44,19,3,3,0,231.57894736842107,0,0
+829813,V Kohli,2015,2015-05-17,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,1,2,0,0,0,50.0,0,0
+829815,RG Sharma,2015,2015-05-17,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Sunrisers Hyderabad,7,2,0,1,0,350.0,0,0
+829817,RG Sharma,2015,2015-05-19,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,19,14,1,1,1,135.71428571428572,0,0
+829819,V Kohli,2015,2015-05-20,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Rajasthan Royals,12,18,0,0,1,66.66666666666666,0,0
+829821,V Kohli,2015,2015-05-22,JSCA International Stadium Complex,Royal Challengers Bangalore,Chennai Super Kings,12,9,1,1,1,133.33333333333331,0,0
+829823,RG Sharma,2015,2015-05-24,Eden Gardens,Mumbai Indians,Chennai Super Kings,50,26,6,2,1,192.30769230769232,1,0
+980901,RG Sharma,2016,2016-04-09,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiants,7,5,1,0,1,140.0,0,0
+980907,V Kohli,2016,2016-04-12,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,75,51,7,3,1,147.05882352941177,1,0
+980909,RG Sharma,2016,2016-04-13,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,84,54,10,3,0,155.55555555555557,1,0
+980917,RG Sharma,2016,2016-04-16,Wankhede Stadium,Mumbai Indians,Gujarat Lions,7,9,1,0,1,77.77777777777779,0,0
+980921,V Kohli,2016,2016-04-17,M Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,79,48,7,3,1,164.58333333333331,1,0
+980923,RG Sharma,2016,2016-04-18,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Sunrisers Hyderabad,5,8,0,0,1,62.5,0,0
+980927,RG Sharma,2016,2016-04-20,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,62,44,4,3,1,140.9090909090909,1,0
+980927,V Kohli,2016,2016-04-20,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,33,30,3,0,1,110.00000000000001,0,0
+980931,V Kohli,2016,2016-04-22,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Rising Pune Supergiants,80,63,7,2,1,126.98412698412697,1,0
+980933,RG Sharma,2016,2016-04-23,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,65,48,7,1,1,135.41666666666669,1,0
+980937,V Kohli,2016,2016-04-24,Saurashtra Cricket Association Stadium,Royal Challengers Bangalore,Gujarat Lions,100,63,11,1,0,158.73015873015873,0,1
+980941,RG Sharma,2016,2016-04-25,"Punjab Cricket Association IS Bindra Stadium, Mohali",Mumbai Indians,Kings XI Punjab,0,2,0,0,1,0.0,0,0
+980947,RG Sharma,2016,2016-04-28,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,68,49,8,2,0,138.77551020408163,1,0
+980953,V Kohli,2016,2016-04-30,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bangalore,Sunrisers Hyderabad,14,17,1,0,1,82.35294117647058,0,0
+980957,RG Sharma,2016,2016-05-01,Maharashtra Cricket Association Stadium,Mumbai Indians,Rising Pune Supergiants,85,60,8,3,0,141.66666666666669,1,0
+980959,V Kohli,2016,2016-05-02,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,52,44,4,0,1,118.18181818181819,1,0
+980969,V Kohli,2016,2016-05-07,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rising Pune Supergiants,108,58,8,7,0,186.20689655172413,0,1
+980973,RG Sharma,2016,2016-05-08,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,5,3,1,0,1,166.66666666666669,0,0
+980977,V Kohli,2016,2016-05-09,"Punjab Cricket Association IS Bindra Stadium, Mohali",Royal Challengers Bangalore,Kings XI Punjab,20,21,2,0,1,95.23809523809523,0,0
+980981,RG Sharma,2016,2016-05-11,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,25,24,3,0,1,104.16666666666667,0,0
+980981,V Kohli,2016,2016-05-11,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,7,7,0,1,1,100.0,0,0
+980985,RG Sharma,2016,2016-05-13,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Kings XI Punjab,15,24,1,0,1,62.5,0,0
+980987,V Kohli,2016,2016-05-14,M Chinnaswamy Stadium,Royal Challengers Bangalore,Gujarat Lions,109,55,6,8,1,198.1818181818182,0,1
+980993,RG Sharma,2016,2016-05-15,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Mumbai Indians,Delhi Daredevils,31,21,1,3,1,147.61904761904762,0,0
+980995,V Kohli,2016,2016-05-16,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,75,51,5,3,0,147.05882352941177,1,0
+980999,V Kohli,2016,2016-05-18,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,113,50,12,8,1,225.99999999999997,0,1
+981007,RG Sharma,2016,2016-05-21,Green Park,Mumbai Indians,Gujarat Lions,30,17,4,2,1,176.47058823529412,0,0
+981011,V Kohli,2016,2016-05-22,Shaheed Veer Narayan Singh International Stadium,Royal Challengers Bangalore,Delhi Daredevils,54,45,6,0,0,120.0,1,0
+981013,V Kohli,2016,2016-05-24,M Chinnaswamy Stadium,Royal Challengers Bangalore,Gujarat Lions,0,2,0,0,1,0.0,0,0
+981019,V Kohli,2016,2016-05-29,M Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,54,35,5,2,1,154.2857142857143,1,0
+1082592,RG Sharma,2017,2017-04-06,Maharashtra Cricket Association Stadium,Mumbai Indians,Rising Pune Supergiant,3,7,0,0,1,42.857142857142854,0,0
+1082597,RG Sharma,2017,2017-04-09,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,2,6,0,0,1,33.33333333333333,0,0
+1082600,RG Sharma,2017,2017-04-12,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,4,4,0,0,1,100.0,0,0
+1082602,RG Sharma,2017,2017-04-14,M Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,0,2,0,0,1,0.0,0,0
+1082602,V Kohli,2017,2017-04-14,M Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,62,47,5,2,1,131.91489361702128,1,0
+1082606,RG Sharma,2017,2017-04-16,Wankhede Stadium,Mumbai Indians,Gujarat Lions,40,29,3,1,0,137.93103448275863,0,0
+1082607,V Kohli,2017,2017-04-16,M Chinnaswamy Stadium,Royal Challengers Bangalore,Rising Pune Supergiant,28,19,3,1,1,147.36842105263156,0,0
+1082610,V Kohli,2017,2017-04-18,Saurashtra Cricket Association Stadium,Royal Challengers Bangalore,Gujarat Lions,64,50,7,1,1,128.0,1,0
+1082614,RG Sharma,2017,2017-04-22,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,5,9,0,0,1,55.55555555555556,0,0
+1082617,V Kohli,2017,2017-04-23,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,0,1,0,0,1,0.0,0,0
+1082618,RG Sharma,2017,2017-04-24,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiant,58,39,6,3,1,148.71794871794873,1,0
+1082621,V Kohli,2017,2017-04-27,M Chinnaswamy Stadium,Royal Challengers Bangalore,Gujarat Lions,10,13,0,1,1,76.92307692307693,0,0
+1082624,V Kohli,2017,2017-04-29,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Rising Pune Supergiant,55,48,4,1,1,114.58333333333333,1,0
+1082625,RG Sharma,2017,2017-04-29,Saurashtra Cricket Association Stadium,Mumbai Indians,Gujarat Lions,5,13,0,0,1,38.46153846153847,0,0
+1082628,RG Sharma,2017,2017-05-01,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,56,37,6,1,0,151.35135135135135,1,0
+1082628,V Kohli,2017,2017-05-01,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,20,14,0,2,1,142.85714285714286,0,0
+1082633,V Kohli,2017,2017-05-05,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,6,6,1,0,1,100.0,0,0
+1082635,RG Sharma,2017,2017-05-06,Feroz Shah Kotla,Mumbai Indians,Delhi Daredevils,10,6,1,0,1,166.66666666666669,0,0
+1082636,V Kohli,2017,2017-05-07,M Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,5,9,0,0,1,55.55555555555556,0,0
+1082638,RG Sharma,2017,2017-05-08,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Sunrisers Hyderabad,67,45,6,2,1,148.88888888888889,1,0
+1082641,RG Sharma,2017,2017-05-11,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,5,7,0,0,1,71.42857142857143,0,0
+1082644,RG Sharma,2017,2017-05-13,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,27,21,4,1,1,128.57142857142858,0,0
+1082646,V Kohli,2017,2017-05-14,Feroz Shah Kotla,Royal Challengers Bangalore,Delhi Daredevils,58,45,3,3,1,128.88888888888889,1,0
+1082647,RG Sharma,2017,2017-05-16,Wankhede Stadium,Mumbai Indians,Rising Pune Supergiant,1,2,0,0,1,50.0,0,0
+1082649,RG Sharma,2017,2017-05-19,M Chinnaswamy Stadium,Mumbai Indians,Kolkata Knight Riders,26,24,1,1,1,108.33333333333333,0,0
+1082650,RG Sharma,2017,2017-05-21,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,Rising Pune Supergiant,24,22,4,0,1,109.09090909090908,0,0
+1136561,RG Sharma,2018,2018-04-07,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,15,18,1,1,1,83.33333333333334,0,0
+1136563,V Kohli,2018,2018-04-08,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,31,33,1,1,1,93.93939393939394,0,0
+1136567,RG Sharma,2018,2018-04-12,Rajiv Gandhi International Stadium,Mumbai Indians,Sunrisers Hyderabad,11,10,1,1,1,110.00000000000001,0,0
+1136568,V Kohli,2018,2018-04-13,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,21,16,4,0,1,131.25,0,0
+1136569,RG Sharma,2018,2018-04-14,Wankhede Stadium,Mumbai Indians,Delhi Daredevils,18,15,2,0,1,120.0,0,0
+1136571,V Kohli,2018,2018-04-15,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,57,30,7,2,1,190.0,1,0
+1136574,RG Sharma,2018,2018-04-17,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,94,52,10,5,1,180.76923076923077,1,0
+1136574,V Kohli,2018,2018-04-17,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,92,62,7,4,0,148.38709677419354,1,0
+1136579,V Kohli,2018,2018-04-21,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Daredevils,30,26,2,1,1,115.38461538461537,0,0
+1136581,RG Sharma,2018,2018-04-22,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,0,1,0,0,1,0.0,0,0
+1136583,RG Sharma,2018,2018-04-24,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,2,6,0,0,1,33.33333333333333,0,0
+1136584,V Kohli,2018,2018-04-25,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,18,15,3,0,1,120.0,0,0
+1136587,RG Sharma,2018,2018-04-28,Maharashtra Cricket Association Stadium,Mumbai Indians,Chennai Super Kings,56,33,6,2,0,169.6969696969697,1,0
+1136589,V Kohli,2018,2018-04-29,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,68,44,5,3,0,154.54545454545453,1,0
+1136591,RG Sharma,2018,2018-05-01,M.Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,0,1,0,0,1,0.0,0,0
+1136591,V Kohli,2018,2018-05-01,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,32,26,2,1,1,123.07692307692308,0,0
+1136594,RG Sharma,2018,2018-05-04,Holkar Cricket Stadium,Mumbai Indians,Kings XI Punjab,24,15,1,2,0,160.0,0,0
+1136595,V Kohli,2018,2018-05-05,Maharashtra Cricket Association Stadium,Royal Challengers Bangalore,Chennai Super Kings,8,11,1,0,1,72.72727272727273,0,0
+1136597,RG Sharma,2018,2018-05-06,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,11,11,1,0,1,100.0,0,0
+1136599,V Kohli,2018,2018-05-07,Rajiv Gandhi International Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,39,30,5,1,1,130.0,0,0
+1136601,RG Sharma,2018,2018-05-09,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,36,31,2,1,1,116.12903225806453,0,0
+1136605,V Kohli,2018,2018-05-12,Arun Jaitley Stadium,Royal Challengers Bangalore,Delhi Daredevils,70,40,7,3,1,175.0,1,0
+1136607,RG Sharma,2018,2018-05-13,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,0,1,0,0,1,0.0,0,0
+1136608,V Kohli,2018,2018-05-14,Holkar Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,48,28,6,2,0,171.42857142857142,0,0
+1136610,RG Sharma,2018,2018-05-16,Wankhede Stadium,Mumbai Indians,Kings XI Punjab,6,10,0,0,1,60.0,0,0
+1136611,V Kohli,2018,2018-05-17,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,12,11,2,0,1,109.09090909090908,0,0
+1136613,V Kohli,2018,2018-05-19,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,4,9,0,0,1,44.44444444444444,0,0
+1136615,RG Sharma,2018,2018-05-20,Arun Jaitley Stadium,Mumbai Indians,Delhi Daredevils,13,11,1,0,1,118.18181818181819,0,0
+1175356,V Kohli,2019,2019-03-23,MA Chidambaram Stadium,Royal Challengers Bangalore,Chennai Super Kings,6,12,0,0,1,50.0,0,0
+1175358,RG Sharma,2019,2019-03-24,Wankhede Stadium,Mumbai Indians,Delhi Capitals,14,13,2,0,1,107.6923076923077,0,0
+1175362,RG Sharma,2019,2019-03-28,M.Chinnaswamy Stadium,Mumbai Indians,Royal Challengers Bangalore,48,33,8,1,1,145.45454545454547,0,0
+1175362,V Kohli,2019,2019-03-28,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Mumbai Indians,46,32,6,0,1,143.75,0,0
+1175364,RG Sharma,2019,2019-03-30,Punjab Cricket Association IS Bindra Stadium,Mumbai Indians,Kings XI Punjab,32,18,5,0,1,177.77777777777777,0,0
+1175366,V Kohli,2019,2019-03-31,Rajiv Gandhi International Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,3,10,0,0,1,30.0,0,0
+1175369,V Kohli,2019,2019-04-02,Sawai Mansingh Stadium,Royal Challengers Bangalore,Rajasthan Royals,23,25,3,0,1,92.0,0,0
+1175370,RG Sharma,2019,2019-04-03,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,13,18,1,0,1,72.22222222222221,0,0
+1175372,V Kohli,2019,2019-04-05,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,84,49,9,2,1,171.42857142857142,1,0
+1178394,RG Sharma,2019,2019-04-06,Rajiv Gandhi International Stadium,Mumbai Indians,Sunrisers Hyderabad,11,14,0,1,1,78.57142857142857,0,0
+1178395,V Kohli,2019,2019-04-07,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Delhi Capitals,41,33,1,2,1,124.24242424242425,0,0
+1178402,RG Sharma,2019,2019-04-13,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,47,32,6,1,1,146.875,0,0
+1178403,V Kohli,2019,2019-04-13,Punjab Cricket Association IS Bindra Stadium,Royal Challengers Bangalore,Kings XI Punjab,67,53,8,0,1,126.41509433962264,1,0
+1178406,RG Sharma,2019,2019-04-15,Wankhede Stadium,Mumbai Indians,Royal Challengers Bangalore,28,19,2,2,1,147.36842105263156,0,0
+1178406,V Kohli,2019,2019-04-15,Wankhede Stadium,Royal Challengers Bangalore,Mumbai Indians,8,9,1,0,1,88.88888888888889,0,0
+1178409,RG Sharma,2019,2019-04-18,Arun Jaitley Stadium,Mumbai Indians,Delhi Capitals,30,22,3,1,1,136.36363636363635,0,0
+1178410,V Kohli,2019,2019-04-19,Eden Gardens,Royal Challengers Bangalore,Kolkata Knight Riders,100,58,9,4,1,172.41379310344826,0,1
+1178411,RG Sharma,2019,2019-04-20,Sawai Mansingh Stadium,Mumbai Indians,Rajasthan Royals,5,7,1,0,1,71.42857142857143,0,0
+1178414,V Kohli,2019,2019-04-21,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Chennai Super Kings,9,8,2,0,1,112.5,0,0
+1178417,V Kohli,2019,2019-04-24,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Kings XI Punjab,13,8,2,0,1,162.5,0,0
+1178419,RG Sharma,2019,2019-04-26,MA Chidambaram Stadium,Mumbai Indians,Chennai Super Kings,67,48,6,3,1,139.58333333333331,1,0
+1178421,V Kohli,2019,2019-04-28,Arun Jaitley Stadium,Royal Challengers Bangalore,Delhi Capitals,23,17,2,1,1,135.29411764705884,0,0
+1178422,RG Sharma,2019,2019-04-28,Eden Gardens,Mumbai Indians,Kolkata Knight Riders,12,9,3,0,1,133.33333333333331,0,0
+1178424,V Kohli,2019,2019-04-30,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Rajasthan Royals,25,7,1,3,1,357.14285714285717,0,0
+1178426,RG Sharma,2019,2019-05-02,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,24,18,5,0,1,133.33333333333331,0,0
+1178429,V Kohli,2019,2019-05-04,M.Chinnaswamy Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,16,7,2,1,1,228.57142857142856,0,0
+1178431,RG Sharma,2019,2019-05-05,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,55,48,8,0,0,114.58333333333333,1,0
+1181764,RG Sharma,2019,2019-05-07,MA Chidambaram Stadium,Mumbai Indians,Chennai Super Kings,4,2,1,0,1,200.0,0,0
+1181768,RG Sharma,2019,2019-05-12,Rajiv Gandhi International Stadium,Mumbai Indians,Chennai Super Kings,15,14,1,1,1,107.14285714285714,0,0
+1216492,RG Sharma,2020/21,2020-09-19,Sheikh Zayed Stadium,Mumbai Indians,Chennai Super Kings,12,10,2,0,1,120.0,0,0
+1216494,V Kohli,2020/21,2020-10-21,Sheikh Zayed Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,18,17,2,0,0,105.88235294117648,0,0
+1216495,RG Sharma,2020/21,2020-11-03,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,4,7,0,0,1,57.14285714285714,0,0
+1216499,V Kohli,2020/21,2020-10-28,Sheikh Zayed Stadium,Royal Challengers Bangalore,Mumbai Indians,9,14,0,0,1,64.28571428571429,0,0
+1216502,V Kohli,2020/21,2020-10-31,Sharjah Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,7,7,0,0,1,100.0,0,0
+1216503,RG Sharma,2020/21,2020-10-01,Sheikh Zayed Stadium,Mumbai Indians,Kings XI Punjab,70,45,8,3,1,155.55555555555557,1,0
+1216505,V Kohli,2020/21,2020-11-02,Sheikh Zayed Stadium,Royal Challengers Bangalore,Delhi Capitals,29,24,2,1,1,120.83333333333333,0,0
+1216508,RG Sharma,2020/21,2020-09-23,Sheikh Zayed Stadium,Mumbai Indians,Kolkata Knight Riders,80,54,3,6,1,148.14814814814815,1,0
+1216510,V Kohli,2020/21,2020-09-24,Dubai International Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,1,5,0,0,1,20.0,0,0
+1216511,RG Sharma,2020/21,2020-10-06,Sheikh Zayed Stadium,Mumbai Indians,Rajasthan Royals,35,23,2,3,1,152.17391304347828,0,0
+1216514,V Kohli,2020/21,2020-10-03,Sheikh Zayed Stadium,Royal Challengers Bangalore,Rajasthan Royals,72,53,7,2,0,135.8490566037736,1,0
+1216517,RG Sharma,2020/21,2020-10-18,Dubai International Cricket Stadium,Mumbai Indians,Kings XI Punjab,11,11,2,0,1,100.0,0,0
+1216519,V Kohli,2020/21,2020-10-05,Dubai International Cricket Stadium,Royal Challengers Bangalore,Delhi Capitals,43,39,2,1,1,110.25641025641026,0,0
+1216522,V Kohli,2020/21,2020-10-17,Dubai International Cricket Stadium,Royal Challengers Bangalore,Rajasthan Royals,43,32,1,2,1,134.375,0,0
+1216525,V Kohli,2020/21,2020-10-10,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,90,52,4,4,0,173.0769230769231,1,0
+1216526,RG Sharma,2020/21,2020-10-16,Sheikh Zayed Stadium,Mumbai Indians,Kolkata Knight Riders,35,36,5,1,1,97.22222222222221,0,0
+1216529,RG Sharma,2020/21,2020-10-11,Sheikh Zayed Stadium,Mumbai Indians,Delhi Capitals,5,12,0,0,1,41.66666666666667,0,0
+1216531,V Kohli,2020/21,2020-10-15,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kings XI Punjab,48,39,3,0,1,123.07692307692308,0,0
+1216534,V Kohli,2020/21,2020-09-21,Dubai International Cricket Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,14,13,0,0,1,107.6923076923077,0,0
+1216538,RG Sharma,2020/21,2020-10-04,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,6,5,0,1,1,120.0,0,0
+1216540,V Kohli,2020/21,2020-10-12,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,33,28,1,0,0,117.85714285714286,0,0
+1216544,V Kohli,2020/21,2020-10-25,Dubai International Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,50,43,1,1,1,116.27906976744187,1,0
+1216547,RG Sharma,2020/21,2020-09-28,Dubai International Cricket Stadium,Mumbai Indians,Royal Challengers Bangalore,8,8,0,1,1,100.0,0,0
+1216547,V Kohli,2020/21,2020-09-28,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,8,13,1,0,1,61.53846153846154,0,0
+1237177,RG Sharma,2020/21,2020-11-05,Dubai International Cricket Stadium,Mumbai Indians,Delhi Capitals,0,1,0,0,1,0.0,0,0
+1237178,V Kohli,2020/21,2020-11-06,Sheikh Zayed Stadium,Royal Challengers Bangalore,Sunrisers Hyderabad,6,7,0,0,1,85.71428571428571,0,0
+1237181,RG Sharma,2020/21,2020-11-10,Dubai International Cricket Stadium,Mumbai Indians,Delhi Capitals,68,51,5,4,1,133.33333333333331,1,0
+1254058,RG Sharma,2021,2021-04-09,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Royal Challengers Bangalore,19,15,1,1,0,126.66666666666666,0,0
+1254058,V Kohli,2021,2021-04-09,"MA Chidambaram Stadium, Chepauk, Chennai",Royal Challengers Bangalore,Mumbai Indians,33,29,4,0,1,113.79310344827587,0,0
+1254062,RG Sharma,2021,2021-04-13,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Kolkata Knight Riders,43,32,3,1,1,134.375,0,0
+1254063,V Kohli,2021,2021-04-14,"MA Chidambaram Stadium, Chepauk, Chennai",Royal Challengers Bangalore,Sunrisers Hyderabad,33,29,4,0,1,113.79310344827587,0,0
+1254066,RG Sharma,2021,2021-04-17,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Sunrisers Hyderabad,32,25,2,2,1,128.0,0,0
+1254067,V Kohli,2021,2021-04-18,"MA Chidambaram Stadium, Chepauk, Chennai",Royal Challengers Bangalore,Kolkata Knight Riders,5,6,1,0,1,83.33333333333334,0,0
+1254070,RG Sharma,2021,2021-04-20,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Delhi Capitals,44,30,3,3,1,146.66666666666666,0,0
+1254073,V Kohli,2021,2021-04-22,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Rajasthan Royals,72,47,6,3,0,153.19148936170214,1,0
+1254074,RG Sharma,2021,2021-04-23,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Punjab Kings,63,52,5,2,1,121.15384615384615,1,0
+1254076,V Kohli,2021,2021-04-25,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,8,7,1,0,1,114.28571428571428,0,0
+1254079,V Kohli,2021,2021-04-27,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bangalore,Delhi Capitals,12,11,2,0,1,109.09090909090908,0,0
+1254081,RG Sharma,2021,2021-04-29,"Arun Jaitley Stadium, Delhi",Mumbai Indians,Rajasthan Royals,14,17,0,1,1,82.35294117647058,0,0
+1254083,V Kohli,2021,2021-04-30,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bangalore,Punjab Kings,35,34,3,1,1,102.94117647058823,0,0
+1254084,RG Sharma,2021,2021-05-01,"Arun Jaitley Stadium, Delhi",Mumbai Indians,Chennai Super Kings,35,24,4,1,1,145.83333333333331,0,0
+1254087,V Kohli,2021,2021-09-20,"Zayed Cricket Stadium, Abu Dhabi",Royal Challengers Bangalore,Kolkata Knight Riders,5,4,1,0,1,125.0,0,0
+1254088,RG Sharma,2021,2021-10-08,"Zayed Cricket Stadium, Abu Dhabi",Mumbai Indians,Sunrisers Hyderabad,18,13,3,0,1,138.46153846153845,0,0
+1254090,V Kohli,2021,2021-10-03,Sharjah Cricket Stadium,Royal Challengers Bangalore,Punjab Kings,25,24,2,1,1,104.16666666666667,0,0
+1254093,RG Sharma,2021,2021-10-05,Sharjah Cricket Stadium,Mumbai Indians,Rajasthan Royals,22,13,1,2,1,169.23076923076923,0,0
+1254095,V Kohli,2021,2021-10-06,"Zayed Cricket Stadium, Abu Dhabi",Royal Challengers Bangalore,Sunrisers Hyderabad,5,4,1,0,1,125.0,0,0
+1254096,RG Sharma,2021,2021-09-23,"Zayed Cricket Stadium, Abu Dhabi",Mumbai Indians,Kolkata Knight Riders,33,30,4,0,1,110.00000000000001,0,0
+1254099,RG Sharma,2021,2021-09-28,"Zayed Cricket Stadium, Abu Dhabi",Mumbai Indians,Punjab Kings,8,10,1,0,1,80.0,0,0
+1254101,V Kohli,2021,2021-10-08,Dubai International Cricket Stadium,Royal Challengers Bangalore,Delhi Capitals,4,8,0,0,1,50.0,0,0
+1254103,V Kohli,2021,2021-09-29,Dubai International Cricket Stadium,Royal Challengers Bangalore,Rajasthan Royals,25,20,4,0,1,125.0,0,0
+1254108,RG Sharma,2021,2021-09-26,Dubai International Cricket Stadium,Mumbai Indians,Royal Challengers Bangalore,43,28,5,1,1,153.57142857142858,0,0
+1254108,V Kohli,2021,2021-09-26,Dubai International Cricket Stadium,Royal Challengers Bangalore,Mumbai Indians,51,42,3,3,1,121.42857142857142,1,0
+1254112,RG Sharma,2021,2021-10-02,Sharjah Cricket Stadium,Mumbai Indians,Delhi Capitals,7,10,1,0,1,70.0,0,0
+1254113,V Kohli,2021,2021-09-24,Sharjah Cricket Stadium,Royal Challengers Bangalore,Chennai Super Kings,53,41,6,1,1,129.26829268292684,1,0
+1254115,V Kohli,2021,2021-10-11,Sharjah Cricket Stadium,Royal Challengers Bangalore,Kolkata Knight Riders,39,33,5,0,1,118.18181818181819,0,0
+1304048,RG Sharma,2022,2022-03-27,"Brabourne Stadium, Mumbai",Mumbai Indians,Delhi Capitals,41,32,4,2,1,128.125,0,0
+1304049,V Kohli,2022,2022-03-27,"Dr DY Patil Sports Academy, Mumbai",Royal Challengers Bangalore,Punjab Kings,41,29,1,2,0,141.3793103448276,0,0
+1304052,V Kohli,2022,2022-03-30,"Dr DY Patil Sports Academy, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,12,7,2,0,1,171.42857142857142,0,0
+1304055,RG Sharma,2022,2022-04-02,"Dr DY Patil Sports Academy, Mumbai",Mumbai Indians,Rajasthan Royals,10,5,0,1,1,200.0,0,0
+1304059,V Kohli,2022,2022-04-05,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Rajasthan Royals,5,6,0,0,0,83.33333333333334,0,0
+1304060,RG Sharma,2022,2022-04-06,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,Kolkata Knight Riders,3,12,0,0,1,25.0,0,0
+1304064,RG Sharma,2022,2022-04-09,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,Royal Challengers Bangalore,26,15,4,1,1,173.33333333333334,0,0
+1304064,V Kohli,2022,2022-04-09,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bangalore,Mumbai Indians,48,36,5,0,1,133.33333333333331,0,0
+1304068,V Kohli,2022,2022-04-12,"Dr DY Patil Sports Academy, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,1,3,0,0,1,33.33333333333333,0,0
+1304069,RG Sharma,2022,2022-04-13,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,Punjab Kings,28,17,3,2,1,164.70588235294116,0,0
+1304072,RG Sharma,2022,2022-04-16,"Brabourne Stadium, Mumbai",Mumbai Indians,Lucknow Super Giants,6,7,1,0,1,85.71428571428571,0,0
+1304073,V Kohli,2022,2022-04-16,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,12,14,1,0,1,85.71428571428571,0,0
+1304077,V Kohli,2022,2022-04-19,"Dr DY Patil Sports Academy, Mumbai",Royal Challengers Bangalore,Lucknow Super Giants,0,1,0,0,1,0.0,0,0
+1304079,RG Sharma,2022,2022-04-21,"Dr DY Patil Sports Academy, Mumbai",Mumbai Indians,Chennai Super Kings,0,2,0,0,1,0.0,0,0
+1304082,V Kohli,2022,2022-04-23,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,0,1,0,0,1,0.0,0,0
+1304083,RG Sharma,2022,2022-04-24,"Wankhede Stadium, Mumbai",Mumbai Indians,Lucknow Super Giants,39,31,5,1,1,125.80645161290323,0,0
+1304085,V Kohli,2022,2022-04-26,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bangalore,Rajasthan Royals,9,10,2,0,1,90.0,0,0
+1304089,V Kohli,2022,2022-04-30,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Gujarat Titans,58,53,6,1,1,109.43396226415094,1,0
+1304090,RG Sharma,2022,2022-04-30,"Dr DY Patil Sports Academy, Mumbai",Mumbai Indians,Rajasthan Royals,2,5,0,0,1,40.0,0,0
+1304095,V Kohli,2022,2022-05-04,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bangalore,Chennai Super Kings,30,33,3,1,1,90.9090909090909,0,0
+1304097,RG Sharma,2022,2022-05-06,"Brabourne Stadium, Mumbai",Mumbai Indians,Gujarat Titans,43,28,5,2,1,153.57142857142858,0,0
+1304100,V Kohli,2022,2022-05-08,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,0,1,0,0,1,0.0,0,0
+1304102,RG Sharma,2022,2022-05-09,"Dr DY Patil Sports Academy, Mumbai",Mumbai Indians,Kolkata Knight Riders,2,6,0,0,1,33.33333333333333,0,0
+1304105,RG Sharma,2022,2022-05-12,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,18,14,4,0,1,128.57142857142858,0,0
+1304106,V Kohli,2022,2022-05-13,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Punjab Kings,20,14,2,1,1,142.85714285714286,0,0
+1304111,RG Sharma,2022,2022-05-17,"Wankhede Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,48,36,2,4,1,133.33333333333331,0,0
+1304113,V Kohli,2022,2022-05-19,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Gujarat Titans,73,54,8,2,1,135.1851851851852,1,0
+1304115,RG Sharma,2022,2022-05-21,"Wankhede Stadium, Mumbai",Mumbai Indians,Delhi Capitals,2,13,0,0,1,15.384615384615385,0,0
+1312198,V Kohli,2022,2022-05-25,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Lucknow Super Giants,25,24,2,0,1,104.16666666666667,0,0
+1312199,V Kohli,2022,2022-05-27,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bangalore,Rajasthan Royals,7,8,0,1,1,87.5,0,0
+1359479,RG Sharma,2023,2023-04-02,"M Chinnaswamy Stadium, Bengaluru",Mumbai Indians,Royal Challengers Bangalore,1,10,0,0,1,10.0,0,0
+1359479,V Kohli,2023,2023-04-02,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Mumbai Indians,82,49,6,5,0,167.3469387755102,1,0
+1359483,V Kohli,2023,2023-04-06,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Kolkata Knight Riders,21,18,3,0,1,116.66666666666667,0,0
+1359486,RG Sharma,2023,2023-04-08,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,21,13,3,1,1,161.53846153846155,0,0
+1359489,V Kohli,2023,2023-04-10,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Lucknow Super Giants,61,44,4,4,1,138.63636363636365,1,0
+1359490,RG Sharma,2023,2023-04-11,"Arun Jaitley Stadium, Delhi",Mumbai Indians,Delhi Capitals,65,45,6,4,1,144.44444444444443,1,0
+1359494,V Kohli,2023,2023-04-15,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Delhi Capitals,50,34,6,1,1,147.05882352941177,1,0
+1359496,RG Sharma,2023,2023-04-16,"Wankhede Stadium, Mumbai",Mumbai Indians,Kolkata Knight Riders,20,13,1,2,1,153.84615384615387,0,0
+1359498,V Kohli,2023,2023-04-17,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Chennai Super Kings,6,4,1,0,1,150.0,0,0
+1359499,RG Sharma,2023,2023-04-18,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Mumbai Indians,Sunrisers Hyderabad,28,18,6,0,1,155.55555555555557,0,0
+1359501,V Kohli,2023,2023-04-20,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Royal Challengers Bangalore,Punjab Kings,59,47,5,1,1,125.53191489361701,1,0
+1359505,RG Sharma,2023,2023-04-22,"Wankhede Stadium, Mumbai",Mumbai Indians,Punjab Kings,44,27,4,3,1,162.96296296296296,0,0
+1359506,V Kohli,2023,2023-04-23,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Rajasthan Royals,0,1,0,0,1,0.0,0,0
+1359509,RG Sharma,2023,2023-04-25,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,Gujarat Titans,2,8,0,0,1,25.0,0,0
+1359510,V Kohli,2023,2023-04-26,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Kolkata Knight Riders,54,37,6,0,1,145.94594594594594,1,0
+1359516,RG Sharma,2023,2023-04-30,"Wankhede Stadium, Mumbai",Mumbai Indians,Rajasthan Royals,3,5,0,0,1,60.0,0,0
+1359517,V Kohli,2023,2023-05-01,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Royal Challengers Bangalore,Lucknow Super Giants,31,30,3,0,1,103.33333333333334,0,0
+1359520,RG Sharma,2023,2023-05-03,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Mumbai Indians,Punjab Kings,0,3,0,0,1,0.0,0,0
+1359523,RG Sharma,2023,2023-05-06,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Chennai Super Kings,0,3,0,0,1,0.0,0,0
+1359524,V Kohli,2023,2023-05-06,"Arun Jaitley Stadium, Delhi",Royal Challengers Bangalore,Delhi Capitals,55,46,5,0,1,119.56521739130434,1,0
+1359528,RG Sharma,2023,2023-05-09,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,7,8,1,0,1,87.5,0,0
+1359528,V Kohli,2023,2023-05-09,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Mumbai Indians,1,4,0,0,1,25.0,0,0
+1359531,RG Sharma,2023,2023-05-12,"Wankhede Stadium, Mumbai",Mumbai Indians,Gujarat Titans,29,18,3,2,1,161.11111111111111,0,0
+1359534,V Kohli,2023,2023-05-14,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Rajasthan Royals,18,19,1,0,1,94.73684210526315,0,0
+1359537,RG Sharma,2023,2023-05-16,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Mumbai Indians,Lucknow Super Giants,37,25,1,3,1,148.0,0,0
+1359539,V Kohli,2023,2023-05-18,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Royal Challengers Bangalore,Sunrisers Hyderabad,100,63,12,4,1,158.73015873015873,0,1
+1359543,RG Sharma,2023,2023-05-21,"Wankhede Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,56,37,8,1,1,151.35135135135135,1,0
+1359544,V Kohli,2023,2023-05-21,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bangalore,Gujarat Titans,101,61,13,1,0,165.5737704918033,0,1
+1370351,RG Sharma,2023,2023-05-24,"MA Chidambaram Stadium, Chepauk, Chennai",Mumbai Indians,Lucknow Super Giants,11,10,1,1,1,110.00000000000001,0,0
+1370352,RG Sharma,2023,2023-05-26,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,Gujarat Titans,8,7,1,0,1,114.28571428571428,0,0
+1422119,V Kohli,2024,2024-03-22,"MA Chidambaram Stadium, Chepauk, Chennai",Royal Challengers Bengaluru,Chennai Super Kings,21,20,0,1,1,105.0,0,0
+1422123,RG Sharma,2024,2024-03-24,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,Gujarat Titans,43,29,7,1,1,148.27586206896552,0,0
+1422124,V Kohli,2024,2024-03-25,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Punjab Kings,77,49,11,2,1,157.14285714285714,1,0
+1422126,RG Sharma,2024,2024-03-27,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Mumbai Indians,Sunrisers Hyderabad,26,12,1,3,1,216.66666666666666,0,0
+1422128,V Kohli,2024,2024-03-29,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Kolkata Knight Riders,83,59,4,4,0,140.67796610169492,1,0
+1422132,RG Sharma,2024,2024-04-01,"Wankhede Stadium, Mumbai",Mumbai Indians,Rajasthan Royals,0,1,0,0,1,0.0,0,0
+1422133,V Kohli,2024,2024-04-02,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Lucknow Super Giants,22,16,2,1,1,137.5,0,0
+1422137,V Kohli,2024,2024-04-06,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bengaluru,Rajasthan Royals,113,72,12,4,0,156.94444444444443,0,1
+1422138,RG Sharma,2024,2024-04-07,"Wankhede Stadium, Mumbai",Mumbai Indians,Delhi Capitals,49,27,6,3,1,181.4814814814815,0,0
+1426263,RG Sharma,2024,2024-04-11,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bengaluru,38,24,3,3,1,158.33333333333331,0,0
+1426263,V Kohli,2024,2024-04-11,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,Mumbai Indians,3,9,0,0,1,33.33333333333333,0,0
+1426267,RG Sharma,2024,2024-04-14,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,105,63,11,5,0,166.66666666666669,0,1
+1426268,V Kohli,2024,2024-04-15,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Sunrisers Hyderabad,42,20,6,2,1,210.0,0,0
+1426271,RG Sharma,2024,2024-04-18,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Mumbai Indians,Punjab Kings,36,25,2,3,1,144.0,0,0
+1426274,V Kohli,2024,2024-04-21,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,Kolkata Knight Riders,18,7,1,2,1,257.14285714285717,0,0
+1426276,RG Sharma,2024,2024-04-22,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Rajasthan Royals,6,5,1,0,1,120.0,0,0
+1426279,V Kohli,2024,2024-04-25,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Royal Challengers Bengaluru,Sunrisers Hyderabad,51,43,4,1,1,118.6046511627907,1,0
+1426281,RG Sharma,2024,2024-04-27,"Arun Jaitley Stadium, Delhi",Mumbai Indians,Delhi Capitals,8,8,1,0,1,100.0,0,0
+1426283,V Kohli,2024,2024-04-28,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,Gujarat Titans,70,44,6,3,0,159.0909090909091,1,0
+1426286,RG Sharma,2024,2024-04-30,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Mumbai Indians,Lucknow Super Giants,4,5,1,0,1,80.0,0,0
+1426289,RG Sharma,2024,2024-05-03,"Wankhede Stadium, Mumbai",Mumbai Indians,Kolkata Knight Riders,11,12,0,1,1,91.66666666666666,0,0
+1426290,V Kohli,2024,2024-05-04,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Gujarat Titans,42,27,2,4,1,155.55555555555557,0,0
+1426293,RG Sharma,2024,2024-05-06,"Wankhede Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,4,5,1,0,1,80.0,0,0
+1426296,V Kohli,2024,2024-05-09,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Royal Challengers Bengaluru,Punjab Kings,92,47,7,6,1,195.74468085106383,1,0
+1426298,RG Sharma,2024,2024-05-11,"Eden Gardens, Kolkata",Mumbai Indians,Kolkata Knight Riders,19,24,1,1,1,79.16666666666666,0,0
+1426300,V Kohli,2024,2024-05-12,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Delhi Capitals,27,13,1,3,1,207.6923076923077,0,0
+1426305,RG Sharma,2024,2024-05-17,"Wankhede Stadium, Mumbai",Mumbai Indians,Lucknow Super Giants,68,38,10,3,1,178.94736842105263,1,0
+1426306,V Kohli,2024,2024-05-18,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,Chennai Super Kings,47,29,3,4,1,162.06896551724137,0,0
+1426310,V Kohli,2024,2024-05-22,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,Rajasthan Royals,33,24,3,1,1,137.5,0,0
